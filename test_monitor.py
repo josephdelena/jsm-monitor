@@ -70,6 +70,24 @@ class T2(unittest.TestCase):
     def test_nan(self):
         with mock.patch.object(m, "http_json", return_value={"data":{"price":"nan"}}):
             with self.assertRaises(RuntimeError): m.price_orca("x", True)
+class TAlertTextHedge(unittest.TestCase):
+    BASE = {"label": "L", "unit": "u", "lower": 1.0, "upper": 2.0, "close_actions": ["a"]}
+    def _t(self, status, **kw):
+        return m.alert_text({**self.BASE, **kw}, status, 1.5, 10.0, 20.0)
+    def test_no_hedge_omits_restore(self):
+        self.assertNotIn("Kembalikan short", self._t("in", hedge_usd="TANPA hedge"))
+        self.assertNotIn("Kembalikan short", self._t("in", hedge_usd="  tanpa short"))
+    def test_hedge_keeps_restore(self):
+        self.assertIn("Kembalikan short", self._t("in", hedge_usd="$575 short"))
+    def test_missing_hedge_keeps_restore(self):
+        t = self._t("in")
+        self.assertIn("Kembalikan short", t)
+        self.assertIn("lihat catatan", t)
+    def test_out_unaffected(self):
+        t = self._t("out_low", hedge_usd="TANPA hedge")
+        self.assertIn("TUTUP SEKARANG", t)
+        self.assertNotIn("Kembalikan short", t)
+
 class TPriceAlert(unittest.TestCase):
     def test_classify_and_hysteresis(self):
         self.assertEqual(m.classify_price_alert(0.62, 0.63), "below")

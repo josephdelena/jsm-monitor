@@ -9,7 +9,7 @@
       "unit": "USDC per cbBTC",
       "lower": 59257.6976,
       "upper": 67591.9646,
-      "hedge_usd": "TANPA hedge (fase up in the sky, wallet BWwc, 0,03399 cbBTC)",
+      "hedge_usd": "TANPA hedge (fase up in the sky, wallet BWwc, 0,03436 cbBTC)",
       "close_actions": [
         "KELUAR ATAS (>67.592): tarik pool = impas modal $2.151 + fee; simpan USDC, masuk lagi hanya kalau fee BTC 7 hari >=1,5x",
         "KELUAR BAWAH (<59.258): JANGAN jual. Tunggu 12 jam berturut-turut di bawah range (harga pool), lalu pasang ulang up in the sky",

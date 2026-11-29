@@ -122,7 +122,7 @@ def alert_text(pos, status, price, d_low, d_high):
         f"Range: {rng}",
         f"Jarak ke bawah: {d_low:+.2f}% | ke atas: {d_high:+.2f}%",
     ]
-    if status == "in":
+    if status == "in" and not str(pos.get("hedge_usd", "")).strip().upper().startswith("TANPA"):
         lines.append("")
         lines.append("Kalau sebelumnya sempat KELUAR dan SL/Stop Market GMX sudah kena: "
                      "ukuran short sekarang salah. Kembalikan short ke ukuran awal "
