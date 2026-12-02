@@ -1,6 +1,6 @@
 {
- "ts_unix": 1796187040,
- "ts_wib": "2026-12-02 11:50",
+ "ts_unix": 1796190631,
+ "ts_wib": "2026-12-02 12:50",
  "owner": [
   "0xDab08002447CEd3778D4f7e21CE1967fFd3BC2CF",
   "0x3CC1C62b49620689De18dCC31D672e59b97f911b"
@@ -15,29 +15,29 @@
    "wallet": "0xDab08002447CEd3778D4f7e21CE1967fFd3BC2CF",
    "fee_tier": 0.0005,
    "pool": "0xd0b53d9277642d899df5c87a3966a349a798f224",
-   "price": 1673.425027,
+   "price": 1667.43872,
    "range": [
     1642.594772,
     1980.33856
    ],
    "in_range": true,
-   "value_usd": 962.8,
-   "fees_usd": 21.65,
-   "coin_amount": 0.516189,
-   "usdc_amount": 99.0,
+   "value_usd": 959.68,
+   "fees_usd": 21.64,
+   "coin_amount": 0.527653,
+   "usdc_amount": 79.85,
    "ir": {
     "since": 1795193463,
-    "last": 1796187000,
-    "in_s": 835500,
-    "tot_s": 993300,
+    "last": 1796190600,
+    "in_s": 839100,
+    "tot_s": 996900,
     "fee0": 0.06
    },
    "inrange": {
-    "jam_dihitung": 275.92,
-    "jam_inrange": 232.08,
-    "pct_inrange": 84.1,
-    "fee_dihitung_usd": 21.59,
-    "fee_per_jam_inrange_usd": 0.093,
+    "jam_dihitung": 276.92,
+    "jam_inrange": 233.08,
+    "pct_inrange": 84.2,
+    "fee_dihitung_usd": 21.58,
+    "fee_per_jam_inrange_usd": 0.0926,
     "fee_hari_inrange_pct": 0.232,
     "fee_hari_nyata_pct": 0.195
    }
@@ -51,29 +51,29 @@
    "wallet": "0x3CC1C62b49620689De18dCC31D672e59b97f911b",
    "fee_tier": 0.0005,
    "pool": "0xd0b53d9277642d899df5c87a3966a349a798f224",
-   "price": 1673.425027,
+   "price": 1667.438719,
    "range": [
     1642.594772,
     1994.248864
    ],
    "in_range": true,
-   "value_usd": 1755.47,
+   "value_usd": 1749.75,
    "fees_usd": 37.94,
-   "coin_amount": 0.94488,
-   "usdc_amount": 174.28,
+   "coin_amount": 0.965063,
+   "usdc_amount": 140.57,
    "ir": {
     "since": 1795193463,
-    "last": 1796187000,
-    "in_s": 836100,
-    "tot_s": 993300,
+    "last": 1796190600,
+    "in_s": 839700,
+    "tot_s": 996900,
     "fee0": 0.15
    },
    "inrange": {
-    "jam_dihitung": 275.92,
-    "jam_inrange": 232.25,
+    "jam_dihitung": 276.92,
+    "jam_inrange": 233.25,
     "pct_inrange": 84.2,
     "fee_dihitung_usd": 37.79,
-    "fee_per_jam_inrange_usd": 0.1627,
+    "fee_per_jam_inrange_usd": 0.162,
     "fee_hari_inrange_pct": 0.222,
     "fee_hari_nyata_pct": 0.187
    }
@@ -87,29 +87,29 @@
    "wallet": "0xDab08002447CEd3778D4f7e21CE1967fFd3BC2CF",
    "fee_tier": 0.0005,
    "pool": "0x2e587b9e7aa638d7eb7db5fe7447513bc4d0d28b",
-   "price": 60122.354043,
+   "price": 59865.348296,
    "range": [
     59151.134973,
     68312.213964
    ],
    "in_range": true,
-   "value_usd": 944.68,
-   "fees_usd": 22.05,
-   "coin_amount": 0.013891,
-   "usdc_amount": 109.5,
+   "value_usd": 941.05,
+   "fees_usd": 22.04,
+   "coin_amount": 0.014373,
+   "usdc_amount": 80.61,
    "ir": {
     "since": 1795193463,
-    "last": 1796187000,
-    "in_s": 797100,
-    "tot_s": 993300,
+    "last": 1796190600,
+    "in_s": 800700,
+    "tot_s": 996900,
     "fee0": 0.07
    },
    "inrange": {
-    "jam_dihitung": 275.92,
-    "jam_inrange": 221.42,
-    "pct_inrange": 80.2,
-    "fee_dihitung_usd": 21.98,
-    "fee_per_jam_inrange_usd": 0.0993,
+    "jam_dihitung": 276.92,
+    "jam_inrange": 222.42,
+    "pct_inrange": 80.3,
+    "fee_dihitung_usd": 21.97,
+    "fee_per_jam_inrange_usd": 0.0988,
     "fee_hari_inrange_pct": 0.252,
     "fee_hari_nyata_pct": 0.202
    }
@@ -122,30 +122,30 @@
    "pair": "cbBTC/USDC",
    "fee_tier": 0.0004,
    "pool": "HxA6SKW5qA4o12fjVgTpXdq2YnZ5Zv1s7SB4FFomsyLM",
-   "price": 60123.792117,
+   "price": 59851.860677,
    "range": [
     59257.697565,
     67591.964573
    ],
    "in_range": true,
-   "value_usd": 2064.74,
-   "fees_usd": 11.22,
-   "coin_amount": 0.030468,
-   "usdc_amount": 232.88,
+   "value_usd": 2056.29,
+   "fees_usd": 11.3,
+   "coin_amount": 0.031684,
+   "usdc_amount": 159.95,
    "ir": {
     "since": 1795920647,
-    "last": 1796187000,
-    "in_s": 206400,
-    "tot_s": 266100,
+    "last": 1796190600,
+    "in_s": 210000,
+    "tot_s": 269700,
     "fee0": 0.0
    },
    "inrange": {
-    "jam_dihitung": 73.92,
-    "jam_inrange": 57.33,
-    "pct_inrange": 77.6,
-    "fee_dihitung_usd": 11.22,
-    "fee_per_jam_inrange_usd": 0.1957,
-    "fee_hari_inrange_pct": 0.227,
+    "jam_dihitung": 74.92,
+    "jam_inrange": 58.33,
+    "pct_inrange": 77.9,
+    "fee_dihitung_usd": 11.3,
+    "fee_per_jam_inrange_usd": 0.1937,
+    "fee_hari_inrange_pct": 0.226,
     "fee_hari_nyata_pct": 0.176
    }
   },
@@ -157,29 +157,29 @@
    "pair": "SOL/USDC",
    "fee_tier": 0.0004,
    "pool": "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE",
-   "price": 72.680755,
+   "price": 72.375323,
    "range": [
     67.754432,
     83.552852
    ],
    "in_range": true,
-   "value_usd": 1113.09,
-   "fees_usd": 16.95,
-   "coin_amount": 10.1275,
-   "usdc_amount": 377.01,
+   "value_usd": 1109.94,
+   "fees_usd": 16.97,
+   "coin_amount": 10.444563,
+   "usdc_amount": 354.02,
    "ir": {
     "since": 1795090140,
-    "last": 1796187000,
-    "in_s": 1050300,
-    "tot_s": 1096800,
+    "last": 1796190600,
+    "in_s": 1053900,
+    "tot_s": 1100400,
     "fee0": 0.0
    },
    "inrange": {
-    "jam_dihitung": 304.67,
-    "jam_inrange": 291.75,
+    "jam_dihitung": 305.67,
+    "jam_inrange": 292.75,
     "pct_inrange": 95.8,
-    "fee_dihitung_usd": 16.95,
-    "fee_per_jam_inrange_usd": 0.0581,
+    "fee_dihitung_usd": 16.97,
+    "fee_per_jam_inrange_usd": 0.058,
     "fee_hari_inrange_pct": 0.125,
     "fee_hari_nyata_pct": 0.12
    }
@@ -192,31 +192,31 @@
    "pair": "cbBTC/USDC",
    "fee_tier": 0.0004,
    "pool": "HxA6SKW5qA4o12fjVgTpXdq2YnZ5Zv1s7SB4FFomsyLM",
-   "price": 60123.792117,
+   "price": 59851.860677,
    "range": [
     59447.61641,
     68627.158218
    ],
    "in_range": true,
-   "value_usd": 1081.73,
+   "value_usd": 1077.16,
    "fees_usd": 22.7,
-   "coin_amount": 0.016535,
-   "usdc_amount": 87.59,
+   "coin_amount": 0.017121,
+   "usdc_amount": 52.43,
    "ir": {
     "since": 1795193463,
-    "last": 1796187000,
-    "in_s": 696300,
-    "tot_s": 993300,
+    "last": 1796190600,
+    "in_s": 699900,
+    "tot_s": 996900,
     "fee0": 0.01
    },
    "inrange": {
-    "jam_dihitung": 275.92,
-    "jam_inrange": 193.42,
-    "pct_inrange": 70.1,
+    "jam_dihitung": 276.92,
+    "jam_inrange": 194.42,
+    "pct_inrange": 70.2,
     "fee_dihitung_usd": 22.69,
-    "fee_per_jam_inrange_usd": 0.1173,
+    "fee_per_jam_inrange_usd": 0.1167,
     "fee_hari_inrange_pct": 0.26,
-    "fee_hari_nyata_pct": 0.182
+    "fee_hari_nyata_pct": 0.183
    }
   }
  ],
