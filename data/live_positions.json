@@ -1,6 +1,6 @@
 {
- "ts_unix": 1796391644,
- "ts_wib": "2026-12-04 20:40",
+ "ts_unix": 1796395254,
+ "ts_wib": "2026-12-04 21:40",
  "owner": [
   "0xDab08002447CEd3778D4f7e21CE1967fFd3BC2CF",
   "0x3CC1C62b49620689De18dCC31D672e59b97f911b"
@@ -15,31 +15,31 @@
    "wallet": "0xDab08002447CEd3778D4f7e21CE1967fFd3BC2CF",
    "fee_tier": 0.0005,
    "pool": "0xd0b53d9277642d899df5c87a3966a349a798f224",
-   "price": 1591.896974,
+   "price": 1573.659706,
    "range": [
     1642.594772,
     1980.33856
    ],
    "in_range": false,
-   "value_usd": 916.77,
+   "value_usd": 906.27,
    "fees_usd": 0.25,
    "coin_amount": 0.5759,
    "usdc_amount": 0.0,
    "ir": {
     "since": 1795193463,
-    "last": 1796391600,
+    "last": 1796395200,
     "in_s": 923700,
-    "tot_s": 1197900,
+    "tot_s": 1201500,
     "fee0": 0.06
    },
    "inrange": {
-    "jam_dihitung": 332.75,
+    "jam_dihitung": 333.75,
     "jam_inrange": 256.58,
-    "pct_inrange": 77.1,
+    "pct_inrange": 76.9,
     "fee_dihitung_usd": 0.19,
     "fee_per_jam_inrange_usd": 0.0007,
     "fee_hari_inrange_pct": 0.002,
-    "fee_hari_nyata_pct": 0.001
+    "fee_hari_nyata_pct": 0.002
    }
   },
   {
@@ -51,27 +51,27 @@
    "wallet": "0xDab08002447CEd3778D4f7e21CE1967fFd3BC2CF",
    "fee_tier": 0.0005,
    "pool": "0x2e587b9e7aa638d7eb7db5fe7447513bc4d0d28b",
-   "price": 52467.795032,
+   "price": 51604.793558,
    "range": [
     59151.134973,
     68312.213964
    ],
    "in_range": false,
-   "value_usd": 825.19,
+   "value_usd": 811.62,
    "fees_usd": 0.0,
    "coin_amount": 0.015728,
    "usdc_amount": 0.0,
    "ir": {
     "since": 1795193463,
-    "last": 1796391600,
+    "last": 1796395200,
     "in_s": 871800,
-    "tot_s": 1197900,
+    "tot_s": 1201500,
     "fee0": 0.07
    },
    "inrange": {
-    "jam_dihitung": 332.75,
+    "jam_dihitung": 333.75,
     "jam_inrange": 242.17,
-    "pct_inrange": 72.8,
+    "pct_inrange": 72.6,
     "fee_dihitung_usd": 0.0,
     "fee_per_jam_inrange_usd": 0.0,
     "fee_hari_inrange_pct": 0.0,
@@ -86,31 +86,31 @@
    "pair": "SOL/USDC",
    "fee_tier": 0.0004,
    "pool": "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE",
-   "price": 66.337248,
+   "price": 65.122712,
    "range": [
     67.754432,
     83.552852
    ],
    "in_range": false,
-   "value_usd": 1028.23,
-   "fees_usd": 22.55,
+   "value_usd": 1009.4,
+   "fees_usd": 22.35,
    "coin_amount": 15.5,
    "usdc_amount": 0.0,
    "ir": {
     "since": 1795090140,
-    "last": 1796391600,
+    "last": 1796395200,
     "in_s": 1179600,
-    "tot_s": 1301400,
+    "tot_s": 1305000,
     "fee0": 0.0
    },
    "inrange": {
-    "jam_dihitung": 361.5,
+    "jam_dihitung": 362.5,
     "jam_inrange": 327.67,
-    "pct_inrange": 90.6,
-    "fee_dihitung_usd": 22.55,
-    "fee_per_jam_inrange_usd": 0.0688,
-    "fee_hari_inrange_pct": 0.161,
-    "fee_hari_nyata_pct": 0.146
+    "pct_inrange": 90.4,
+    "fee_dihitung_usd": 22.35,
+    "fee_per_jam_inrange_usd": 0.0682,
+    "fee_hari_inrange_pct": 0.162,
+    "fee_hari_nyata_pct": 0.147
    }
   },
   {
@@ -121,31 +121,31 @@
    "pair": "cbBTC/USDC",
    "fee_tier": 0.0004,
    "pool": "HxA6SKW5qA4o12fjVgTpXdq2YnZ5Zv1s7SB4FFomsyLM",
-   "price": 52407.339856,
+   "price": 51571.919284,
    "range": [
     59447.61641,
     68627.158218
    ],
    "in_range": false,
-   "value_usd": 943.33,
-   "fees_usd": 22.16,
+   "value_usd": 928.29,
+   "fees_usd": 22.0,
    "coin_amount": 0.018,
    "usdc_amount": 0.0,
    "ir": {
     "since": 1795193463,
-    "last": 1796391600,
+    "last": 1796395200,
     "in_s": 748200,
-    "tot_s": 1197900,
+    "tot_s": 1201500,
     "fee0": 0.01
    },
    "inrange": {
-    "jam_dihitung": 332.75,
+    "jam_dihitung": 333.75,
     "jam_inrange": 207.83,
-    "pct_inrange": 62.5,
-    "fee_dihitung_usd": 22.15,
-    "fee_per_jam_inrange_usd": 0.1066,
-    "fee_hari_inrange_pct": 0.271,
-    "fee_hari_nyata_pct": 0.169
+    "pct_inrange": 62.3,
+    "fee_dihitung_usd": 21.99,
+    "fee_per_jam_inrange_usd": 0.1058,
+    "fee_hari_inrange_pct": 0.274,
+    "fee_hari_nyata_pct": 0.17
    }
   }
  ],
