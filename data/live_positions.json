@@ -1,47 +1,11 @@
 {
- "ts_unix": 1796398847,
- "ts_wib": "2026-12-04 22:40",
+ "ts_unix": 1796402438,
+ "ts_wib": "2026-12-04 23:40",
  "owner": [
   "0xDab08002447CEd3778D4f7e21CE1967fFd3BC2CF",
   "0x3CC1C62b49620689De18dCC31D672e59b97f911b"
  ],
  "positions": [
-  {
-   "key": "base:6625058",
-   "chain": "base",
-   "dex": "Uniswap v3",
-   "id": 6625058,
-   "pair": "WETH/USDC",
-   "wallet": "0xDab08002447CEd3778D4f7e21CE1967fFd3BC2CF",
-   "fee_tier": 0.0005,
-   "pool": "0xd0b53d9277642d899df5c87a3966a349a798f224",
-   "price": 1555.499687,
-   "range": [
-    1642.594772,
-    1980.33856
-   ],
-   "in_range": false,
-   "value_usd": 895.81,
-   "fees_usd": 0.25,
-   "coin_amount": 0.5759,
-   "usdc_amount": 0.0,
-   "ir": {
-    "since": 1795193463,
-    "last": 1796398800,
-    "in_s": 923700,
-    "tot_s": 1205100,
-    "fee0": 0.06
-   },
-   "inrange": {
-    "jam_dihitung": 334.75,
-    "jam_inrange": 256.58,
-    "pct_inrange": 76.6,
-    "fee_dihitung_usd": 0.19,
-    "fee_per_jam_inrange_usd": 0.0007,
-    "fee_hari_inrange_pct": 0.002,
-    "fee_hari_nyata_pct": 0.002
-   }
-  },
   {
    "key": "avax:90768",
    "chain": "avax",
@@ -51,27 +15,27 @@
    "wallet": "0xDab08002447CEd3778D4f7e21CE1967fFd3BC2CF",
    "fee_tier": 0.0005,
    "pool": "0x2e587b9e7aa638d7eb7db5fe7447513bc4d0d28b",
-   "price": 50961.406124,
+   "price": 50645.601576,
    "range": [
     59151.134973,
     68312.213964
    ],
    "in_range": false,
-   "value_usd": 801.5,
+   "value_usd": 796.53,
    "fees_usd": 0.0,
    "coin_amount": 0.015728,
    "usdc_amount": 0.0,
    "ir": {
     "since": 1795193463,
-    "last": 1796398800,
+    "last": 1796402400,
     "in_s": 871800,
-    "tot_s": 1205100,
+    "tot_s": 1208700,
     "fee0": 0.07
    },
    "inrange": {
-    "jam_dihitung": 334.75,
+    "jam_dihitung": 335.75,
     "jam_inrange": 242.17,
-    "pct_inrange": 72.3,
+    "pct_inrange": 72.1,
     "fee_dihitung_usd": 0.0,
     "fee_per_jam_inrange_usd": 0.0,
     "fee_hari_inrange_pct": 0.0,
@@ -86,29 +50,29 @@
    "pair": "SOL/USDC",
    "fee_tier": 0.0004,
    "pool": "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE",
-   "price": 64.148937,
+   "price": 64.253371,
    "range": [
     67.754432,
     83.552852
    ],
    "in_range": false,
-   "value_usd": 994.31,
-   "fees_usd": 22.19,
+   "value_usd": 995.93,
+   "fees_usd": 22.21,
    "coin_amount": 15.5,
    "usdc_amount": 0.0,
    "ir": {
     "since": 1795090140,
-    "last": 1796398800,
+    "last": 1796402400,
     "in_s": 1179600,
-    "tot_s": 1308600,
+    "tot_s": 1312200,
     "fee0": 0.0
    },
    "inrange": {
-    "jam_dihitung": 363.5,
+    "jam_dihitung": 364.5,
     "jam_inrange": 327.67,
-    "pct_inrange": 90.1,
-    "fee_dihitung_usd": 22.19,
-    "fee_per_jam_inrange_usd": 0.0677,
+    "pct_inrange": 89.9,
+    "fee_dihitung_usd": 22.21,
+    "fee_per_jam_inrange_usd": 0.0678,
     "fee_hari_inrange_pct": 0.163,
     "fee_hari_nyata_pct": 0.147
    }
@@ -121,30 +85,30 @@
    "pair": "cbBTC/USDC",
    "fee_tier": 0.0004,
    "pool": "HxA6SKW5qA4o12fjVgTpXdq2YnZ5Zv1s7SB4FFomsyLM",
-   "price": 51014.309367,
+   "price": 50671.689649,
    "range": [
     59447.61641,
     68627.158218
    ],
    "in_range": false,
-   "value_usd": 918.26,
-   "fees_usd": 21.89,
+   "value_usd": 912.09,
+   "fees_usd": 21.82,
    "coin_amount": 0.018,
    "usdc_amount": 0.0,
    "ir": {
     "since": 1795193463,
-    "last": 1796398800,
+    "last": 1796402400,
     "in_s": 748200,
-    "tot_s": 1205100,
+    "tot_s": 1208700,
     "fee0": 0.01
    },
    "inrange": {
-    "jam_dihitung": 334.75,
+    "jam_dihitung": 335.75,
     "jam_inrange": 207.83,
-    "pct_inrange": 62.1,
-    "fee_dihitung_usd": 21.88,
-    "fee_per_jam_inrange_usd": 0.1053,
-    "fee_hari_inrange_pct": 0.275,
+    "pct_inrange": 61.9,
+    "fee_dihitung_usd": 21.81,
+    "fee_per_jam_inrange_usd": 0.1049,
+    "fee_hari_inrange_pct": 0.276,
     "fee_hari_nyata_pct": 0.171
    }
   }
@@ -312,7 +276,8 @@
   "base:6613009",
   "base:6615888",
   "base:6615897",
-  "base:6624805"
+  "base:6624805",
+  "base:6625058"
  ],
  "closed_since": 1796384426
 }
