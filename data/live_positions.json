@@ -1,47 +1,11 @@
 {
- "ts_unix": 1796420452,
- "ts_wib": "2026-12-05 04:40",
+ "ts_unix": 1796424041,
+ "ts_wib": "2026-12-05 05:40",
  "owner": [
   "0xDab08002447CEd3778D4f7e21CE1967fFd3BC2CF",
   "0x3CC1C62b49620689De18dCC31D672e59b97f911b"
  ],
  "positions": [
-  {
-   "key": "avax:90768",
-   "chain": "avax",
-   "dex": "Uniswap v3",
-   "id": 90768,
-   "pair": "BTC.b/USDC",
-   "wallet": "0xDab08002447CEd3778D4f7e21CE1967fFd3BC2CF",
-   "fee_tier": 0.0005,
-   "pool": "0x2e587b9e7aa638d7eb7db5fe7447513bc4d0d28b",
-   "price": 48144.702661,
-   "range": [
-    59151.134973,
-    68312.213964
-   ],
-   "in_range": false,
-   "value_usd": 757.2,
-   "fees_usd": 0.0,
-   "coin_amount": 0.015728,
-   "usdc_amount": 0.0,
-   "ir": {
-    "since": 1795193463,
-    "last": 1796420400,
-    "in_s": 871800,
-    "tot_s": 1226700,
-    "fee0": 0.07
-   },
-   "inrange": {
-    "jam_dihitung": 340.75,
-    "jam_inrange": 242.17,
-    "pct_inrange": 71.1,
-    "fee_dihitung_usd": 0.0,
-    "fee_per_jam_inrange_usd": 0.0,
-    "fee_hari_inrange_pct": 0.0,
-    "fee_hari_nyata_pct": 0.0
-   }
-  },
   {
    "key": "orca:n1bry66XAmJEMvUBzRLccKeb4gneQjifTf1Jw6q4Deb",
    "chain": "solana",
@@ -50,66 +14,31 @@
    "pair": "SOL/USDC",
    "fee_tier": 0.0004,
    "pool": "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE",
-   "price": 61.398708,
+   "price": 59.972976,
    "range": [
     67.754432,
     83.552852
    ],
    "in_range": false,
-   "value_usd": 951.68,
-   "fees_usd": 21.74,
+   "value_usd": 929.58,
+   "fees_usd": 21.5,
    "coin_amount": 15.5,
    "usdc_amount": 0.0,
    "ir": {
     "since": 1795090140,
-    "last": 1796420400,
+    "last": 1796424000,
     "in_s": 1179600,
-    "tot_s": 1330200,
+    "tot_s": 1333800,
     "fee0": 0.0
    },
    "inrange": {
-    "jam_dihitung": 369.5,
+    "jam_dihitung": 370.5,
     "jam_inrange": 327.67,
-    "pct_inrange": 88.7,
-    "fee_dihitung_usd": 21.74,
-    "fee_per_jam_inrange_usd": 0.0663,
-    "fee_hari_inrange_pct": 0.167,
-    "fee_hari_nyata_pct": 0.148
-   }
-  },
-  {
-   "key": "orca:3eAdQBxaVii7FDBwWedfadeHNpkDVATbA2UpKHa1W6Bm",
-   "chain": "solana",
-   "dex": "Orca",
-   "id": "3eAdQBxaVii7FDBwWedfadeHNpkDVATbA2UpKHa1W6Bm",
-   "pair": "cbBTC/USDC",
-   "fee_tier": 0.0004,
-   "pool": "HxA6SKW5qA4o12fjVgTpXdq2YnZ5Zv1s7SB4FFomsyLM",
-   "price": 48184.3711,
-   "range": [
-    59447.61641,
-    68627.158218
-   ],
-   "in_range": false,
-   "value_usd": 867.32,
-   "fees_usd": 21.33,
-   "coin_amount": 0.018,
-   "usdc_amount": 0.0,
-   "ir": {
-    "since": 1795193463,
-    "last": 1796420400,
-    "in_s": 748200,
-    "tot_s": 1226700,
-    "fee0": 0.01
-   },
-   "inrange": {
-    "jam_dihitung": 340.75,
-    "jam_inrange": 207.83,
-    "pct_inrange": 61.0,
-    "fee_dihitung_usd": 21.32,
-    "fee_per_jam_inrange_usd": 0.1026,
-    "fee_hari_inrange_pct": 0.284,
-    "fee_hari_nyata_pct": 0.173
+    "pct_inrange": 88.4,
+    "fee_dihitung_usd": 21.5,
+    "fee_per_jam_inrange_usd": 0.0656,
+    "fee_hari_inrange_pct": 0.169,
+    "fee_hari_nyata_pct": 0.15
    }
   }
  ],
@@ -119,6 +48,7 @@
   "avax:90649",
   "avax:90698",
   "avax:90728",
+  "avax:90768",
   "base:4182106",
   "base:4182115",
   "base:4192649",
