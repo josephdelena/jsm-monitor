@@ -1,6 +1,6 @@
 {
- "ts_unix": 1796348734,
- "ts_wib": "2026-12-04 08:45",
+ "ts_unix": 1796352338,
+ "ts_wib": "2026-12-04 09:45",
  "owner": [
   "0xDab08002447CEd3778D4f7e21CE1967fFd3BC2CF",
   "0x3CC1C62b49620689De18dCC31D672e59b97f911b"
@@ -15,27 +15,27 @@
    "wallet": "0xDab08002447CEd3778D4f7e21CE1967fFd3BC2CF",
    "fee_tier": 0.0005,
    "pool": "0xd0b53d9277642d899df5c87a3966a349a798f224",
-   "price": 1606.773647,
+   "price": 1588.847501,
    "range": [
     1642.594772,
     1980.33856
    ],
    "in_range": false,
-   "value_usd": 925.34,
+   "value_usd": 915.02,
    "fees_usd": 0.25,
    "coin_amount": 0.5759,
    "usdc_amount": 0.0,
    "ir": {
     "since": 1795193463,
-    "last": 1796348700,
+    "last": 1796352300,
     "in_s": 923700,
-    "tot_s": 1155000,
+    "tot_s": 1158600,
     "fee0": 0.06
    },
    "inrange": {
-    "jam_dihitung": 320.83,
+    "jam_dihitung": 321.83,
     "jam_inrange": 256.58,
-    "pct_inrange": 80.0,
+    "pct_inrange": 79.7,
     "fee_dihitung_usd": 0.19,
     "fee_per_jam_inrange_usd": 0.0007,
     "fee_hari_inrange_pct": 0.002,
@@ -51,27 +51,27 @@
    "wallet": "0xDab08002447CEd3778D4f7e21CE1967fFd3BC2CF",
    "fee_tier": 0.0005,
    "pool": "0x2e587b9e7aa638d7eb7db5fe7447513bc4d0d28b",
-   "price": 52825.881326,
+   "price": 51823.943467,
    "range": [
     59151.134973,
     68312.213964
    ],
    "in_range": false,
-   "value_usd": 830.82,
+   "value_usd": 815.06,
    "fees_usd": 0.0,
    "coin_amount": 0.015728,
    "usdc_amount": 0.0,
    "ir": {
     "since": 1795193463,
-    "last": 1796348700,
+    "last": 1796352300,
     "in_s": 871800,
-    "tot_s": 1155000,
+    "tot_s": 1158600,
     "fee0": 0.07
    },
    "inrange": {
-    "jam_dihitung": 320.83,
+    "jam_dihitung": 321.83,
     "jam_inrange": 242.17,
-    "pct_inrange": 75.5,
+    "pct_inrange": 75.2,
     "fee_dihitung_usd": 0.0,
     "fee_per_jam_inrange_usd": 0.0,
     "fee_hari_inrange_pct": 0.0,
@@ -86,31 +86,31 @@
    "pair": "SOL/USDC",
    "fee_tier": 0.0004,
    "pool": "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE",
-   "price": 68.984603,
+   "price": 67.863471,
    "range": [
     67.754432,
     83.552852
    ],
    "in_range": true,
-   "value_usd": 1068.4,
-   "fees_usd": 22.18,
-   "coin_amount": 14.104654,
-   "usdc_amount": 95.4,
+   "value_usd": 1051.88,
+   "fees_usd": 22.2,
+   "coin_amount": 15.37479,
+   "usdc_amount": 8.49,
    "ir": {
     "since": 1795090140,
-    "last": 1796348700,
-    "in_s": 1168800,
-    "tot_s": 1258500,
+    "last": 1796352300,
+    "in_s": 1172400,
+    "tot_s": 1262100,
     "fee0": 0.0
    },
    "inrange": {
-    "jam_dihitung": 349.58,
-    "jam_inrange": 324.67,
+    "jam_dihitung": 350.58,
+    "jam_inrange": 325.67,
     "pct_inrange": 92.9,
-    "fee_dihitung_usd": 22.18,
-    "fee_per_jam_inrange_usd": 0.0683,
-    "fee_hari_inrange_pct": 0.153,
-    "fee_hari_nyata_pct": 0.143
+    "fee_dihitung_usd": 22.2,
+    "fee_per_jam_inrange_usd": 0.0682,
+    "fee_hari_inrange_pct": 0.156,
+    "fee_hari_nyata_pct": 0.144
    }
   },
   {
@@ -121,31 +121,31 @@
    "pair": "cbBTC/USDC",
    "fee_tier": 0.0004,
    "pool": "HxA6SKW5qA4o12fjVgTpXdq2YnZ5Zv1s7SB4FFomsyLM",
-   "price": 52781.877258,
+   "price": 51778.4631,
    "range": [
     59447.61641,
     68627.158218
    ],
    "in_range": false,
-   "value_usd": 950.07,
-   "fees_usd": 22.24,
+   "value_usd": 932.01,
+   "fees_usd": 22.04,
    "coin_amount": 0.018,
    "usdc_amount": 0.0,
    "ir": {
     "since": 1795193463,
-    "last": 1796348700,
+    "last": 1796352300,
     "in_s": 748200,
-    "tot_s": 1155000,
+    "tot_s": 1158600,
     "fee0": 0.01
    },
    "inrange": {
-    "jam_dihitung": 320.83,
+    "jam_dihitung": 321.83,
     "jam_inrange": 207.83,
-    "pct_inrange": 64.8,
-    "fee_dihitung_usd": 22.23,
-    "fee_per_jam_inrange_usd": 0.107,
-    "fee_hari_inrange_pct": 0.27,
-    "fee_hari_nyata_pct": 0.175
+    "pct_inrange": 64.6,
+    "fee_dihitung_usd": 22.03,
+    "fee_per_jam_inrange_usd": 0.106,
+    "fee_hari_inrange_pct": 0.273,
+    "fee_hari_nyata_pct": 0.176
    }
   }
  ],
