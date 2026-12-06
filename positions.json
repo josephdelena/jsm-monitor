@@ -1,67 +1,40 @@
 {
-  "positions": [
-    {
-      "id": "orca-cbbtc-usdc-2",
-      "label": "Orca cbBTC/USDC 0.04% No 30 upsky ($2.151)",
-      "source": "orca",
-      "pool": "HxA6SKW5qA4o12fjVgTpXdq2YnZ5Zv1s7SB4FFomsyLM",
-      "invert": false,
-      "unit": "USDC per cbBTC",
-      "lower": 59257.6976,
-      "upper": 67591.9646,
-      "hedge_usd": "TANPA hedge (fase up in the sky, wallet BWwc, 0,03436 cbBTC)",
-      "close_actions": [
-        "KELUAR ATAS (>67.592): tarik pool = impas modal $2.151 + fee; simpan USDC, masuk lagi hanya kalau fee BTC 7 hari >=1,5x",
-        "KELUAR BAWAH (<59.258): JANGAN jual. Tunggu 12 jam berturut-turut di bawah range (harga pool), lalu pasang ulang up in the sky",
-        "Upsky tidak di-hedge"
-      ]
-    }
-  ],
+  "positions": [],
   "near_pct": 0.4,
   "out_repeat_min": 30,
   "scan": {
-    "majors": [
-      "SOL",
-      "cbBTC",
-      "WBTC",
-      "whETH",
-      "ETH",
-      "USDC",
-      "USDT",
-      "JitoSOL",
-      "zBTC"
-    ],
+    "majors": ["SOL", "cbBTC", "WBTC", "whETH", "ETH", "USDC", "USDT", "JitoSOL", "zBTC"],
     "min_tvl_usd": 1000000,
     "alert_yield_pct_day": 0.35
   },
   "price_alerts": [
     {
       "id": "sui-navi",
-      "label": "Lending NAVI 1, B & C (Sui)",
+      "label": "Lending NAVI 1 (Sui) — paling tipis",
       "symbol": "SUIUSDT",
-      "below": 0.59,
-      "note": "Setelah likuidasi 21 Nov: likuidasi berikutnya SUI ~0,571 (akun B), ~0,562 (akun C), ~0,555 (akun 1). Bayar sebagian utang pakai jaminan (With Collateral)."
+      "below": 0.53,
+      "note": "Update 6 Des: NAVI 1 likuidasi ~SUI 0,50; NAVI b84 & NAVI DC1 ~SUI 0,46. Jangan jual SUI; NAVI tidak bisa repay-with-collateral. Cek live dulu sebelum bertindak."
     },
     {
-      "id": "btc-kamino",
-      "label": "Lending Kamino Main Market 1 & 2 (Solana)",
+      "id": "btc-lending",
+      "label": "Lending BTC (Kamino BWwc, Aave, Jupiter)",
       "symbol": "BTCUSDT",
-      "below": 53000,
-      "note": "Kamino SOL/BTC Market (LTV 72%, batas 80%): likuidasi kalau BTC & SOL turun bareng ke ~BTC 50.300 / SOL 58,9. Kamino 2 aman (~BTC 45.300). Tarik LP SOL/cbBTC (di bawah range) lalu deposit ke Kamino."
+      "below": 40500,
+      "note": "Update 6 Des: Kamino SOL/BTC BWwc likuidasi ~BTC 38.500 (bareng SOL); Aave Base 2 ~37K; Jupiter ~36,8K; Aave Base 1/Arbitrum ~35K. Tindakan: Kamino BWwc repay dari SOL. Cek live dulu."
     },
     {
       "id": "sol-kamino",
-      "label": "Lending Kamino Main Market 1 & 2 (Solana)",
+      "label": "Lending Kamino SOL/BTC BWwc (Solana)",
       "symbol": "SOLUSDT",
-      "below": 62,
-      "note": "Kamino SOL/BTC Market: likuidasi ~SOL 58,9 / BTC 50.300 kalau turun bareng. Tarik LP SOL/cbBTC lalu deposit ke Kamino."
+      "below": 54,
+      "note": "Update 6 Des: Kamino BWwc likuidasi ~SOL 51,6 kalau BTC ikut turun. Tindakan: repay sebagian utang dari SOL. Cek live dulu."
     },
     {
       "id": "xrp-venus",
       "label": "Lending Venus 1 & 2 (BNB)",
       "symbol": "XRPUSDT",
-      "below": 0.76,
-      "note": "Venus 1 & 2 likuidasi kalau XRP saja turun ke ~0,69 (atau semua koin turun bareng ~13-19%). Bayar sebagian utang USDT."
+      "below": 0.67,
+      "note": "Update 6 Des: Venus 1 likuidasi ~XRP 0,64 (bareng BTC/LINK turun), Venus 2 ~XRP 0,60. Cek live dulu."
     }
   ]
 }
